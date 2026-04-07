@@ -1,0 +1,31 @@
+# CV metadata: describe each CV's language and domain so the agent picks the right one.
+# The agent also reads CV content (RAG), but metadata helps when content extraction is partial.
+#
+# Your CVs (update filenames to match your actual files in cvs/):
+#   - French AI/Full Stack CV
+#   - English AI/Full Stack CV
+#   - Data engineering CV (French or English)
+#   - Web-specialized CV
+#
+# Example: if your file is called "CV_FR_AI_Fullstack.pdf", use that exact name below.
+
+cvs:
+  # French CV for AI and Full Stack roles
+  cv_fr_ai_fullstack.pdf:
+    language: fr
+    domain: ai dev, full stack
+
+  # English CV for AI and Full Stack roles
+  cv_en_ai_fullstack.pdf:
+    language: en
+    domain: ai dev, full stack
+
+  # Data engineering CV
+  cv_data_engineering.pdf:
+    language: en
+    domain: data engineering, data science
+
+  # Web-specialized CV
+  cv_web.pdf:
+    language: fr
+    domain: web dev, frontend, backend
